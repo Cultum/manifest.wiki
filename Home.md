@@ -66,3 +66,7 @@ fixes issue #12
 ## Node.js
 
 [Node best practices](https://github.com/i0natan/nodebestpractices)
+
+## GraphQL design
+https://github.com/Shopify/graphql-design-tutorial/blob/master/TUTORIAL.md
+
